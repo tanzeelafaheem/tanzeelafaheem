@@ -2,7 +2,7 @@
 
 Hi 👋
 
-I'm a Computer Science student passionate about building reliable and scalable software.
+I'm a Computer Science student 
 
 * 💻 Building full-stack web applications with the MERN stack
 * 🌱 Currently learning backend architecture and system design
